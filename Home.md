@@ -63,6 +63,10 @@ Salvar os arquivos e rodar em seu navegador .
 Pronto, agora você tem uma lâmpada que apaga e acende feita com Java Script
 
 
+***
+
+***
 
 
 ## Mostrar data com Java Script
+
