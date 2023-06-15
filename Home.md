@@ -39,6 +39,6 @@ Criar um arquivo html com o seguinte código :
 
    <script src="script.js"></script>
 
-</body>
+ </body>
 
-</html>`
+ </html>`
