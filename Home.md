@@ -5,11 +5,11 @@ O objetivo desse tutorial é fazer um efeito de acender e apagar lâmpada usando
 
 ### 1 Passo : 
 Criar um arquivo html com o seguinte código : 
-`<!DOCTYPE html>
+    `<!DOCTYPE html>
 
-<html lang="pt-br">
+    <html lang="pt-br">
 
-<head>
+    <head>
 
     <meta charset="UTF-8">
 
@@ -19,9 +19,9 @@ Criar um arquivo html com o seguinte código :
 
     <title>Acendendo Led</title>
 
-</head>
+    </head>
 
-<body>
+    <body>
 
     <h1>Acendendo uma lampada com JavaSript</h1>
 
@@ -35,10 +35,10 @@ Criar um arquivo html com o seguinte código :
 
     <img id="myImage" src="apagada.png">
 
-   <button onclick="mudaIMG('apagada.png')">Apagar</button>
+    <button onclick="mudaIMG('apagada.png')">Apagar</button>
 
-   <script src="script.js"></script>
+    <script src="script.js"></script>
 
- </body>
+    </body>
 
- </html>`
+    </html>`
