@@ -46,3 +46,6 @@ Criar um arquivo html com o seguinte código :
 * Note que a presença do seguinte link ao Java Script é necessário : 
     `<script src="script.js"></script>`
 
+### 2 passo : 
+Adicionar os arquivos de imagens a pasta dos arquivos no caso estou usando os nomes acesa.png e apagada.png
+
