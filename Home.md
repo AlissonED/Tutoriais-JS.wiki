@@ -42,3 +42,7 @@ Criar um arquivo html com o seguinte código :
     </body>
 
     </html>`
+
+* Note que a presença do seguinte link ao Java Script é necessário : 
+    `<script src="script.js"></script>`
+
