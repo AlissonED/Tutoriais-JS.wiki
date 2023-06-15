@@ -72,3 +72,49 @@ Pronto, agora você tem uma lâmpada que apaga e acende feita com Java Script
 ### Introdução
 Esse tutorial serve para mostrar como exibir a data em uma página hmtl com Java Script
 
+### 1 Passo : 
+Criar um arquivo html com o seguinte código : 
+    `<!DOCTYPE html>
+
+    <html lang="en">
+
+    <head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Página HMTL JS</title>
+
+    </head>
+
+    <body>
+
+    <h1>Página HMTL JS</h1>
+
+    <button type="button" onclick="dataJS()">exibe data e hora</button>
+
+    <p id="data2"></p>
+
+    <script src="script.js"></script>
+
+   </body>
+
+   </html>`
+
+* Note que a presença do seguinte link ao Java Script é necessário : 
+    `<script src="script.js"></script>`
+
+### 2 Passo : 
+Criar o arquivo Java Script com o seguinte código : 
+    `function dataJS() {
+    document.getElementById('data2').innerHTML = Date();
+    }`
+* Esse código exibe a data e hora local sempre que chamada
+
+### 4 Passo : 
+Salvar os arquivos e rodar em seu navegador .
+
+Pronto, agora você tem um relógio feito com Java Script
