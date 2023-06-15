@@ -46,13 +46,18 @@ Criar um arquivo html com o seguinte código :
 * Note que a presença do seguinte link ao Java Script é necessário : 
     `<script src="script.js"></script>`
 
-### 2 passo : 
+### 2 Passo : 
 Adicionar os arquivos de imagens a pasta dos arquivos no caso estou usando os nomes acesa.png e apagada.png
 
 
-### 3 passo : 
+### 3 Passo : 
 Criar o arquivo Java Script com o seguinte código : 
     `function mudaIMG(img){
     document.getElementById('myImage').src=img;
     }`
 * Esse código cria uma função que altera a source da imagem sempre que chamada
+
+### 4 Passo : 
+Salvar os arquivos e rodar em seu navegador .
+
+Pronto, agora você tem uma lâmpada que apaga e acende feita com Java Script
