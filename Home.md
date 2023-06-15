@@ -14,8 +14,8 @@ Criar um arquivo html com o seguinte código
     `<title>Acendendo Led</title>`
 `</head>`
 `<body>`
-    `Acendendo uma lampada com JavaSript`
-    `O que o JavaScript pode fazer?`
+    `<h1>Acendendo uma lampada com JavaSript</h1>`
+    `<h2>O que o JavaScript pode fazer?</h2>`
     `<p>JavaScript pode mudar um atributo HTML.</p>`
     `<p>Nesse caso JavaScript muda o valor de src (source) atributo de uma imagem.</p>`
 
