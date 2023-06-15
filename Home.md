@@ -49,3 +49,10 @@ Criar um arquivo html com o seguinte código :
 ### 2 passo : 
 Adicionar os arquivos de imagens a pasta dos arquivos no caso estou usando os nomes acesa.png e apagada.png
 
+
+### 3 passo : 
+Criar o arquivo Java Script com o seguinte código : 
+    `function mudaIMG(img){
+    document.getElementById('myImage').src=img;
+    }`
+* Esse código cria uma função que altera a source da imagem sempre que chamada
